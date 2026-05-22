@@ -653,6 +653,7 @@ def main():
         ctrl.input_mode = "walk"
         target_pos = ctrl.default_joint_pos.copy()
         state["reset"] = False
+        print("rbuhg", ctrl.reach_target)
         print("[RESET] Robot reset → WALK mode")
 
       # Step physics in real time (cap catchup to avoid jitter snowball)
